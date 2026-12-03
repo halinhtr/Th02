@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flexbox · Demo TH02</title>
+    <link rel="stylesheet" href="flexbox.css" />
+  </head>
+  <body>
+    <style>
+      * {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font:
+    16px/1.6 system-ui,
+    Arial,
+    sans-serif;
+  color: #173966;
+}
+.demo {
+  max-width: 820px;
+  margin: auto;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 12px;
+  background: #f2f7fd;
+}
+.menu b {
+  margin-right: auto;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.cards article {
+  flex: 1 1 150px;
+  padding: 24px;
+  background: #eaf4ff;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f4f8fd;
+  color: #173153;
+  font:
+    16px/1.55 system-ui,
+    Arial,
+    sans-serif;
+}
+a {
+  color: #075fbf;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+.demo {
+  max-width: 1000px;
+  margin: auto;
+}
+.panel {
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #d8e5f3;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px #17396612;
+}
+.muted {
+  color: #61738b;
+}
+.eyebrow {
+  color: #0878f9;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.focus:focus-visible,
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid #ffbf47;
+  outline-offset: 3px;
+}
+h1 {
+  color: #102759;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.card {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #d8e5f3;
+  border-radius: 16px;
+  transition:
+    transform 0.22s,
+    box-shadow 0.22s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 35px #17396620;
+}
+.photo {
+  height: 250px;
+  width: 250px;
+  margin: 16px auto 0;
+  aspect-ratio: 4/3;
+  background: linear-gradient(135deg, #cee6d7, #799a85);
+  transition: transform 0.35s;
+}
+.card:hover .photo {
+  transform: scale(1.045);
+}
+.photo-one {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+.photo-two {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+.body {
+  position: relative;
+  padding: 20px;
+}
+.body h2 {
+  font-size: 1.08rem;
+  margin: 7px 0;
+  color: #173153;
+}
+.body p {
+  font-size: 0.9rem;
+  color: #61738b;
+}
+.body small {
+  font-size: 0.72rem;
+  color: #647892;
+}
+.tag {
+  display: inline-block;
+  color: #0e7068;
+  background: #e8f3ff;
+  border-radius: 99px;
+  padding: 5px 2px;
+  font-size: 1.52rem;
+  font-weight: 800;
+}
+.hot {
+  position: absolute;
+  font-size: 0.86rem;
+  top: 9px;
+  left: 12px;
+  background: #e2deda;
+  color: #f10606;
+}
+.favorite {
+  position: absolute;
+  z-index: 2;
+  top: 12px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 50%;
+  background: white;
+  color: #a42344;
+  font-size: 1.25rem;
+  box-shadow: 0 3px 12px #17396620;
+}
+.prices {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.prices del {
+  color: #758196;
+  font-size: 0.8rem;
+}
+.prices strong {
+  color: #a42344;
+}
+.rating {
+  margin-left: auto;
+  color: #8a5c00;
+}
+.stock {
+  color: #206a3c !important;
+  font-size: 0.8rem !important;
+}
+.buy,
+.quick {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 9px;
+  font-weight: 750;
+}
+.buy {
+  border: 0;
+  background: hsl(165, 37%, 70%);
+  color: #216355;
+}
+.quick {
+  background: white;
+  color: #216355;
+  border: 1px solid #a9c9e8;
+}
+.buy:active {
+  transform: translateY(1px);
+}
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 100px;
+  height: 100px;
+  margin: 20px auto 0;
+  border-radius: 50%;
+  background: hsl(165, 37%, 70%);
+  color: #216355;
+  font-size: 2.1rem;
+  font-weight: 800;
+}
+.profile {
+  text-align: center;
+}
+.profile a,
+.article a {
+  font-weight: 750;
+}
+dialog {
+  width: min(440px, calc(100% - 30px));
+  border: 0;
+  border-radius: 18px;
+  padding: 25px;
+  color: #173153;
+  box-shadow: 0 20px 80px #10275955;
+}
+dialog::backdrop {
+  background: #10275999;
+}
+.close {
+  float: right;
+  border: 0;
+  background: #eef5fc;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 1.2rem;
+}
+#feedback {
+  color: #536b8d;
+}
+.article .body {
+  display: grid;
+  align-content: start;
+}
+.article .body a {
+  margin-top: 8px;
+}
+@media (max-width: 800px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  body {
+    padding: 14px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+.new {
+  position: absolute;
+  font-size: 0.77rem;
+  top: 48px;
+  left: 12px;
+  background: #e4f5e8;
+  color: #02461d;
+}
+    </style>
+<main class="demo">
+  <nav class="menu">
+    <b>CSE122</b><a href="#">Bài học</a><a href="#">Tài nguyên</a
+    ><button>Đăng ký</button>
+  </nav>
+  <section class="cards">
+          <article class="card product">
+      <img
+        class="photo photo-one"
+        src="https://gomphuctaman.com/wp-content/uploads/2021/03/mai-binh-dap-noi-ve-vang-kim-dap-noi-mau-xanh-la.jpg"
+        alt="Bình gốm màu xanh lá"
+      />
+      <span class="tag hot">Giảm 50%</span><span class="tag new">Mới</span
+      ><button
+        class="favorite"
+        aria-label="Thêm Bình gốm vào yêu thích"
+        aria-pressed="false"
+      >
+        ♡
+      </button>
+      <div class="body">
+        <small>ĐỒ GỐM · MÃ G01</small>
+        <h2>Bình gốm An Nhiên</h2>
+        <p>Gốm thủ công, men xanh rêu · 12 cm</p>
+        <div class="prices">
+          <del>1.012.000 ₫</del><strong>512.000 ₫</strong
+          ><span class="rating">★ 4,8</span>
+        </div>
+        <p class="stock">● Còn hàng</p>
+        <button class="buy" data-name="Bình gốm An Nhiên">
+          Thêm vào giỏ</button
+        ><button
+          class="quick"
+          data-name="Bình gốm An Nhiên"
+          data-description="Gốm thủ công, men xanh rêu. Mã MG-01 · 18 cm · 336.000 ₫"
+        >
+          Xem nhanh
+        </button>
+      </div>
+    </article>
+    <article class="card article">
+      <img
+        class="photo photo-two"
+        src="img.webp"
+        alt="Bàn làm việc gỗ sáng cạnh cửa sổ"
+      />
+      <div class="body">
+        <span class="tag">GÓC SỐNG</span>
+        <h2>Thiết kế góc làm việc gọn gàng</h2>
+        <p>
+          Một vài lựa chọn nhỏ giúp tạo không gian tập trung và thoải mái
+          hơn.
+        </p>
+        <small>Ha Linh · 12 tháng 11, 2026 · 5 phút đọc</small
+        ><a href="#bai-viet">Đọc bài viết →</a>
+      </div>
+    </article>
+    <article class="card profile">
+      <div class="avatar" aria-hidden="true">HL</div>
+      <div class="body">
+        <h2>Ha Linh</h2>
+        <p>
+          Nhà thiết kế sản phẩm · Chia sẻ về vật liệu bền vững và không gian
+          sống.
+        </p>
+        <a href="mailto:hello@example.test">Xem hồ sơ</a>
+      </div>
+    </article>
+  </section>
+</main>
+</body>
+</html>
